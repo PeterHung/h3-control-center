@@ -1,0 +1,19 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Runtime data: never commit model weights, prompts, uploads, outputs, or logs.
+work/h3/
+work/h3-control-runtime/
+work/pycache/
+**/__pycache__/
+*.pyc
+*.log
+
+# Web build dependencies and generated artifacts.
+web-src/node_modules/
+web-src/.git/
+web-src/dist/
+web-src/portal-dist/
+web-src/.wrangler/
